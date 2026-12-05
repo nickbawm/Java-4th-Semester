@@ -3,18 +3,14 @@ import java.util.Scanner;
 public class ArrayAverage {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
-        System.out.print("Enter array size: ");
-        int n = sc.nextInt();
-        int[] arr = new int[n];
+        int[] arr = new int[5];
         int sum = 0;
-
-        System.out.println("Enter " + n + " elements:");
-        for (int i = 0; i < n; i++) {
+        System.out.println("Enter 5 numbers:");
+        for (int i = 0; i < arr.length; i++) {
             arr[i] = sc.nextInt();
             sum += arr[i];
         }
-
-        double avg = (double) sum / n;
-        System.out.println("Average = " + avg);
+        double avg = (double) sum / arr.length;
+        System.out.println("Average: " + avg);
     }
 }
