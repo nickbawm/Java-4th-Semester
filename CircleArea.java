@@ -5,7 +5,7 @@ public class CircleArea {
         Scanner sc = new Scanner(System.in);
         System.out.print("Enter radius: ");
         double r = sc.nextDouble();
-        double area = Math.PI * r * r;
-        System.out.println("Area of Circle = " + area);
+        double area = 3.1416 * r * r;
+        System.out.println("Area of Circle: " + area);
     }
 }
