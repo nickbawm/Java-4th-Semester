@@ -1,27 +1,24 @@
-interface PaymentGateway {
-    void makePayment(double amount);
+interface Payable {
+    void processPayment(double amount);
 }
 
-class CreditCard implements PaymentGateway {
-    @Override
-    public void makePayment(double amount) {
-        System.out.println("Payment of " + amount + " made via Credit Card.");
+class CreditCard implements Payable {
+    public void processPayment(double amount) {
+        System.out.println("Paid BDT " + amount + " using Credit Card.");
     }
 }
 
-class MobileBanking implements PaymentGateway {
-    @Override
-    public void makePayment(double amount) {
-        System.out.println("Payment of " + amount + " made via Mobile Banking.");
+class MobileBanking implements Payable {
+    public void processPayment(double amount) {
+        System.out.println("Paid BDT " + amount + " using Mobile Banking.");
     }
 }
 
 public class PaymentInterfaceDemo {
     public static void main(String[] args) {
-        PaymentGateway pg1 = new CreditCard();
-        PaymentGateway pg2 = new MobileBanking();
-
-        pg1.makePayment(1200);
-        pg2.makePayment(850);
+        Payable card = new CreditCard();
+        Payable mobile = new MobileBanking();
+        card.processPayment(2500);
+        mobile.processPayment(1500);
     }
 }
