@@ -5,16 +5,11 @@ public class CountDigits {
         Scanner sc = new Scanner(System.in);
         System.out.print("Enter a number: ");
         int num = Math.abs(sc.nextInt());
-        int count = 0;
-
-        if (num == 0) {
-            count = 1;
-        } else {
-            while (num > 0) {
-                num /= 10;
-                count++;
-            }
+        int count = (num == 0) ? 1 : 0;
+        while (num > 0) {
+            num /= 10;
+            count++;
         }
-        System.out.println("Total digits = " + count);
+        System.out.println("Total digits: " + count);
     }
 }
