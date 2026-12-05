@@ -14,7 +14,7 @@ class Student {
 
 public class StudentDemo {
     public static void main(String[] args) {
-        Student s1 = new Student("Jessi Bawm", 264626);
+        Student s1 = new Student("Nick Bawm", 264626);
         s1.display();
     }
 }
