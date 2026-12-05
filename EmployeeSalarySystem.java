@@ -1,29 +1,19 @@
-class Employee {
-    double calculateSalary() {
-        return 0;
-    }
+abstract class Employee {
+    abstract double calculateSalary();
 }
 
 class FullTimeEmployee extends Employee {
-    double monthlySalary = 30000;
-
-    @Override
-    double calculateSalary() {
-        return monthlySalary;
-    }
+    double monthlySalary = 35000;
+    double calculateSalary() { return monthlySalary; }
 }
 
 class PartTimeEmployee extends Employee {
-    int hoursWorked = 40;
-    double ratePerHour = 200;
-
-    @Override
-    double calculateSalary() {
-        return hoursWorked * ratePerHour;
-    }
+    int hours = 40;
+    double rate = 500;
+    double calculateSalary() { return hours * rate; }
 }
 
-public class EmployeeSystemDemo {
+public class EmployeeSalarySystem {
     public static void main(String[] args) {
         Employee e1 = new FullTimeEmployee();
         Employee e2 = new PartTimeEmployee();
