@@ -8,13 +8,13 @@ class Student {
     }
 
     void display() {
-        System.out.println("Student Name: " + name + ", ID: " + id);
+        System.out.println("Name: " + name + ", ID: " + id);
     }
 }
 
-public class StudentConstructorDemo {
+public class StudentDemo {
     public static void main(String[] args) {
-        Student s1 = new Student("Tanvir", 101);
+        Student s1 = new Student("Jessi Bawm", 264626);
         s1.display();
     }
 }
