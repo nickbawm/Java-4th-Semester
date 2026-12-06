@@ -15,8 +15,8 @@ class Developer extends BaseEmployee {
 
 public class StaffHierarchy {
     public static void main(String[] args) {
-        Manager m = new Manager("Rahim");
-        Developer d = new Developer("Karim");
+        Manager m = new Manager("Jessi");
+        Developer d = new Developer("Sany");
         m.role();
         d.role();
     }
