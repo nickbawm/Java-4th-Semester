@@ -1,7 +1,7 @@
 package mathops;
 
-public class MathOperations {
-    public int add(int a, int b) {
-        return a + b;
+public class MathHelper {
+    public int square(int x) {
+        return x * x;
     }
 }
